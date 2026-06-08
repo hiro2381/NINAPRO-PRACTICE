@@ -1,0 +1,2 @@
+# NINAPRO-PRACTICE
+EMGジェスチャ分類のデモ
